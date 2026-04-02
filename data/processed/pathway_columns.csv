@@ -1,0 +1,201 @@
+pathway_id,pathway_name
+R-HSA-375280,Amine ligand-binding receptors
+R-SSC-375280,Amine ligand-binding receptors
+R-MMU-375280,Amine ligand-binding receptors
+R-RNO-375280,Amine ligand-binding receptors
+R-CFA-375280,Amine ligand-binding receptors
+R-BTA-375280,Amine ligand-binding receptors
+R-GGA-375280,Amine ligand-binding receptors
+R-XTR-375280,Amine ligand-binding receptors
+R-HSA-373076,Class A/1 (Rhodopsin-like receptors)
+R-HSA-390666,Serotonin receptors
+R-HSA-390696,Adrenoceptors
+R-MMU-390666,Serotonin receptors
+R-RNO-390666,Serotonin receptors
+R-SSC-390666,Serotonin receptors
+R-RNO-390696,Adrenoceptors
+R-GGA-390666,Serotonin receptors
+R-MMU-390696,Adrenoceptors
+R-XTR-390666,Serotonin receptors
+R-BTA-390696,Adrenoceptors
+R-SSC-390696,Adrenoceptors
+R-SSC-373076,Class A/1 (Rhodopsin-like receptors)
+R-CFA-390696,Adrenoceptors
+R-HSA-500792,GPCR ligand binding
+R-MMU-373076,Class A/1 (Rhodopsin-like receptors)
+R-RNO-373076,Class A/1 (Rhodopsin-like receptors)
+R-BTA-390666,Serotonin receptors
+R-HSA-390648,Muscarinic acetylcholine receptors
+R-GGA-373076,Class A/1 (Rhodopsin-like receptors)
+R-SSC-390648,Muscarinic acetylcholine receptors
+R-MMU-390648,Muscarinic acetylcholine receptors
+R-RNO-390648,Muscarinic acetylcholine receptors
+R-XTR-390696,Adrenoceptors
+R-GGA-390696,Adrenoceptors
+R-CFA-390648,Muscarinic acetylcholine receptors
+R-MMU-390651,Dopamine receptors
+R-CFA-373076,Class A/1 (Rhodopsin-like receptors)
+R-XTR-390648,Muscarinic acetylcholine receptors
+R-HSA-392023,Adrenaline signalling through Alpha-2 adrenergic receptor
+R-HSA-390651,Dopamine receptors
+R-CFA-390666,Serotonin receptors
+R-XTR-373076,Class A/1 (Rhodopsin-like receptors)
+R-SSC-392023,Adrenaline signalling through Alpha-2 adrenergic receptor
+R-GGA-392023,Adrenaline signalling through Alpha-2 adrenergic receptor
+R-RNO-390651,Dopamine receptors
+R-SSC-390651,Dopamine receptors
+R-MMU-392023,Adrenaline signalling through Alpha-2 adrenergic receptor
+R-BTA-392023,Adrenaline signalling through Alpha-2 adrenergic receptor
+R-DRE-390696,Adrenoceptors
+R-BTA-390648,Muscarinic acetylcholine receptors
+R-SSC-500792,GPCR ligand binding
+R-RNO-392023,Adrenaline signalling through Alpha-2 adrenergic receptor
+R-CFA-392023,Adrenaline signalling through Alpha-2 adrenergic receptor
+R-XTR-392023,Adrenaline signalling through Alpha-2 adrenergic receptor
+R-DRE-392023,Adrenaline signalling through Alpha-2 adrenergic receptor
+R-BTA-390651,Dopamine receptors
+R-CFA-390651,Dopamine receptors
+R-GGA-390651,Dopamine receptors
+R-BTA-373076,Class A/1 (Rhodopsin-like receptors)
+R-SSC-400042,"Adrenaline,noradrenaline inhibits insulin secretion"
+R-GGA-400042,"Adrenaline,noradrenaline inhibits insulin secretion"
+R-GGA-390648,Muscarinic acetylcholine receptors
+R-MMU-500792,GPCR ligand binding
+R-RNO-500792,GPCR ligand binding
+R-HSA-1475029,Reversible hydration of carbon dioxide
+R-XTR-500792,GPCR ligand binding
+R-MMU-1475029,Reversible hydration of carbon dioxide
+R-SSC-1475029,Reversible hydration of carbon dioxide
+R-BTA-1475029,Reversible hydration of carbon dioxide
+R-CFA-1475029,Reversible hydration of carbon dioxide
+R-HSA-388396,GPCR downstream signalling
+R-XTR-1475029,Reversible hydration of carbon dioxide
+R-HSA-372790,Signaling by GPCR
+R-RNO-1475029,Reversible hydration of carbon dioxide
+R-GGA-500792,GPCR ligand binding
+R-DRE-375280,Amine ligand-binding receptors
+R-HSA-1247673,Erythrocytes take up oxygen and release carbon dioxide
+R-SSC-1247673,Erythrocytes take up oxygen and release carbon dioxide
+R-SSC-1237044,Erythrocytes take up carbon dioxide and release oxygen
+R-SSC-1480926,O2/CO2 exchange in erythrocytes
+R-RNO-390650,Histamine receptors
+R-GGA-1475029,Reversible hydration of carbon dioxide
+R-HSA-390650,Histamine receptors
+R-MMU-390650,Histamine receptors
+R-MMU-1247673,Erythrocytes take up oxygen and release carbon dioxide
+R-HSA-1237044,Erythrocytes take up carbon dioxide and release oxygen
+R-HSA-1480926,O2/CO2 exchange in erythrocytes
+R-MMU-1237044,Erythrocytes take up carbon dioxide and release oxygen
+R-MMU-1480926,O2/CO2 exchange in erythrocytes
+R-CFA-1247673,Erythrocytes take up oxygen and release carbon dioxide
+R-CFA-1237044,Erythrocytes take up carbon dioxide and release oxygen
+R-CFA-1480926,O2/CO2 exchange in erythrocytes
+R-BTA-1247673,Erythrocytes take up oxygen and release carbon dioxide
+R-RNO-1247673,Erythrocytes take up oxygen and release carbon dioxide
+R-BTA-1237044,Erythrocytes take up carbon dioxide and release oxygen
+R-BTA-1480926,O2/CO2 exchange in erythrocytes
+R-RNO-1237044,Erythrocytes take up carbon dioxide and release oxygen
+R-RNO-1480926,O2/CO2 exchange in erythrocytes
+R-CFA-390650,Histamine receptors
+R-SSC-390650,Histamine receptors
+R-HSA-6785807,Interleukin-4 and Interleukin-13 signaling
+R-HSA-112315,Transmission across Chemical Synapses
+R-GGA-390650,Histamine receptors
+R-HSA-416476,G alpha (q) signalling events
+R-CFA-500792,GPCR ligand binding
+R-HSA-112311,Neurotransmitter clearance
+R-XTR-390650,Histamine receptors
+R-HSA-383280,Nuclear Receptor transcription pathway
+R-HSA-6811558,"PI5P, PP2A and IER3 Regulate PI3K/AKT Signaling"
+R-HSA-199418,Negative regulation of the PI3K/AKT network
+R-HSA-2219528,PI3K/AKT Signaling in Cancer
+R-HSA-112316,Neuronal System
+R-HSA-442660,SLC-mediated transport of neurotransmitters
+R-DRE-1475029,Reversible hydration of carbon dioxide
+R-XTR-1247673,Erythrocytes take up oxygen and release carbon dioxide
+R-XTR-1237044,Erythrocytes take up carbon dioxide and release oxygen
+R-XTR-1480926,O2/CO2 exchange in erythrocytes
+R-HSA-9022699,MECP2 regulates neuronal receptors and channels
+R-HSA-2219530,Constitutive Signaling by Aberrant PI3K in Cancer
+R-GGA-1247673,Erythrocytes take up oxygen and release carbon dioxide
+R-GGA-1237044,Erythrocytes take up carbon dioxide and release oxygen
+R-GGA-1480926,O2/CO2 exchange in erythrocytes
+R-HSA-9018682,Biosynthesis of maresins
+R-CFA-418597,G alpha (z) signalling events
+R-CFA-76009,Platelet Aggregation (Plug Formation)
+R-SSC-418597,G alpha (z) signalling events
+R-SSC-76009,Platelet Aggregation (Plug Formation)
+R-HSA-76009,Platelet Aggregation (Plug Formation)
+R-RNO-418597,G alpha (z) signalling events
+R-GGA-112314,Neurotransmitter receptors and postsynaptic signal transmission
+R-RNO-112314,Neurotransmitter receptors and postsynaptic signal transmission
+R-HSA-1234158,Regulation of gene expression by Hypoxia-inducible Factor
+R-HSA-8957322,Metabolism of steroids
+R-HSA-9027307,Biosynthesis of maresin-like SPMs
+R-HSA-5576892,Phase 0 - rapid depolarisation
+R-MMU-418597,G alpha (z) signalling events
+R-GGA-418597,G alpha (z) signalling events
+R-DRE-76009,Platelet Aggregation (Plug Formation)
+R-RNO-76009,Platelet Aggregation (Plug Formation)
+R-DRE-418597,G alpha (z) signalling events
+R-HSA-8986944,Transcriptional Regulation by MECP2
+R-HSA-2162123,Synthesis of Prostaglandins (PG) and Thromboxanes (TX)
+R-HSA-977443,GABA receptor activation
+R-RNO-112315,Transmission across Chemical Synapses
+R-GGA-112315,Transmission across Chemical Synapses
+R-MMU-112311,Neurotransmitter clearance
+R-HSA-5619109,Defective SLC6A2 causes orthostatic intolerance (OI)
+R-HSA-5660724,Defective SLC6A3 causes Parkinsonism-dystonia infantile (PKDYS)
+R-HSA-5619081,Defective SLC6A3 causes Parkinsonism-dystonia infantile (PKDYS)
+R-CFA-112314,Neurotransmitter receptors and postsynaptic signal transmission
+R-XTR-112314,Neurotransmitter receptors and postsynaptic signal transmission
+R-MMU-112314,Neurotransmitter receptors and postsynaptic signal transmission
+R-HSA-112314,Neurotransmitter receptors and postsynaptic signal transmission
+R-HSA-9925563,Developmental Lineage of Pancreatic Ductal Cells
+R-HSA-445095,Interaction between L1 and Ankyrins
+R-BTA-76009,Platelet Aggregation (Plug Formation)
+R-BTA-418597,G alpha (z) signalling events
+R-HSA-418597,G alpha (z) signalling events
+R-GGA-76009,Platelet Aggregation (Plug Formation)
+R-MMU-76009,Platelet Aggregation (Plug Formation)
+R-XTR-76009,Platelet Aggregation (Plug Formation)
+R-HSA-8866910,TFAP2 (AP-2) family regulates transcription of growth factors and their receptors
+R-HSA-3928663,EPHA-mediated growth cone collapse
+R-MMU-112315,Transmission across Chemical Synapses
+R-SSC-112315,Transmission across Chemical Synapses
+R-MMU-442660,SLC-mediated transport of neurotransmitters
+R-BTA-442660,SLC-mediated transport of neurotransmitters
+R-RNO-442660,SLC-mediated transport of neurotransmitters
+R-SSC-442660,SLC-mediated transport of neurotransmitters
+R-BTA-112311,Neurotransmitter clearance
+R-RNO-112311,Neurotransmitter clearance
+R-SSC-112311,Neurotransmitter clearance
+R-HSA-1236394,Signaling by ERBB4
+R-HSA-9820448,Developmental Cell Lineages of the Exocrine Pancreas
+R-HSA-9020591,Interleukin-12 signaling
+R-HSA-447115,Interleukin-12 family signaling
+R-HSA-9018677,Biosynthesis of DHA-derived SPMs
+R-XTR-418597,G alpha (z) signalling events
+R-HSA-5576891,Cardiac conduction
+R-HSA-2161517,Abacavir transmembrane transport
+R-SSC-388396,GPCR downstream signalling
+R-HSA-9749641,Aspirin ADME
+R-SSC-2162123,Synthesis of Prostaglandins (PG) and Thromboxanes (TX)
+R-HSA-6783783,Interleukin-10 signaling
+R-BTA-500792,GPCR ligand binding
+R-HSA-9706374,FLT3 signaling through SRC family kinases
+R-MMU-977443,GABA receptor activation
+R-RNO-977443,GABA receptor activation
+R-SSC-977443,GABA receptor activation
+R-XTR-977443,GABA receptor activation
+R-GGA-977443,GABA receptor activation
+R-XTR-112315,Transmission across Chemical Synapses
+R-BTA-112314,Neurotransmitter receptors and postsynaptic signal transmission
+R-SSC-112314,Neurotransmitter receptors and postsynaptic signal transmission
+R-HSA-416482,G alpha (12/13) signalling events
+R-SSC-416476,G alpha (q) signalling events
+R-HSA-211981,Xenobiotics
+R-CFA-400042,"Adrenaline,noradrenaline inhibits insulin secretion"
+R-HSA-400042,"Adrenaline,noradrenaline inhibits insulin secretion"
+R-HSA-397014,Muscle contraction
+R-HSA-373760,L1CAM interactions
