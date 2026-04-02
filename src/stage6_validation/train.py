@@ -51,8 +51,7 @@ def build_feature_maps(kb: KnowledgeBase, train_cids: list, all_cids: list):
         v_drug_map[cid] = tensor
         
     # 2. Extract V_side embeddings
-    # with open("data/processed/adr_embeddings.pkl", "rb") as f:
-    with open("/kaggle/working/drug-side-effect-prediction/data/processed/unified_kb.pkl", "rb") as f:
+    with open("data/processed/adr_embeddings.pkl", "rb") as f:
         adr_embeddings = pickle.load(f)
     v_side_map = {adr: torch.tensor(emb, dtype=torch.float32) for adr, emb in adr_embeddings.items()}
     
